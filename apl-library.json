@@ -1,0 +1,20 @@
+{
+  "name": "matplotlib_extensions",
+  "package": "matplotlib-extensions",
+  "version": "1.0.0",
+  "title": "مكتبة matplotlib_extensions للغة APL",
+  "description": "مكتبة matplotlib_extensions للغة APL. كلمات عربية للغة APL تلف حزمة mplextensions.",
+  "entry": "matplotlib_extensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "matplotlib-extensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "matplotlib_extensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-matplotlib_extensions"
+}
